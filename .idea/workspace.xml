@@ -5,14 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="44e01dc3-ef1c-4026-9b53-d220d3acb5b0" name="更改" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/aa31e529-cb24-4d17-96b8-d35c0e30ae1b.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/aa31e529-cb24-4d17-96b8-d35c0e30ae1b.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/order_service/conf/conf_mq.go" beforeDir="false" afterPath="$PROJECT_DIR$/order_service/conf/conf_mq.go" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/order_service/handler/order.go" beforeDir="false" afterPath="$PROJECT_DIR$/order_service/handler/order.go" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/order_service/utils/listen_handler/listen_timeout.go" beforeDir="false" afterPath="$PROJECT_DIR$/order_service/utils/listen_handler/listen_timeout.go" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/order_service/utils/mq/enter.go" beforeDir="false" afterPath="$PROJECT_DIR$/order_service/utils/mq/enter.go" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stock_service/conf/conf_mq.go" beforeDir="false" afterPath="$PROJECT_DIR$/stock_service/conf/conf_mq.go" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stock_service/utils/mq/enter.go" beforeDir="false" afterPath="$PROJECT_DIR$/stock_service/utils/mq/enter.go" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
